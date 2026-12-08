@@ -1,0 +1,13 @@
+cable	endpoint
+A	PP1:02
+A	SW1:Gi1/2
+B	PP1:01
+B	SW1:Gi1/1
+C	PP1:03
+C	PP1:03
+E	PP1:05
+E	SW1:Gi1/5
+F	PP1:06
+F	SW1:Gi1/6
+G	PP1:06
+G	SW1:Gi1/8
